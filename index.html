@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LIFE · Health &amp; Fitness</title>
+<style>
+:root{--bg:#ECEFEC;--surface:#fff;--ink:#15211D;--muted:#5A6964;--line:#D3DBD6;--accent:#D9A21B;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1513;--surface:#16201D;--ink:#E4EBE7;--muted:#93A39C;--line:#2A3833;--accent:#E3B23C;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:32px 16px}
+.wrap{max-width:640px;margin:0 auto;display:grid;gap:16px}
+h1{margin:0;font-size:clamp(28px,6vw,38px);letter-spacing:-.02em}
+p{margin:0;color:var(--muted)}
+a.card{display:grid;gap:4px;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:14px;padding:18px 20px;color:inherit;text-decoration:none}
+a.card:hover,a.card:focus-visible{border-color:var(--accent)}
+a.card b{font-size:20px}
+small{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>LIFE · Health &amp; Fitness</h1>
+  <p>Two small apps that work together: one for training, one for food.</p>
+  <a class="card" href="trainer/"><b>Personal Trainer</b><span>4-day full-body rotation with progressive overload, a run plan to 5k, weigh-ins and progress checks.</span></a>
+  <a class="card" href="dietitian/"><b>Dietitian</b><span>Weekly meal plan, grocery list with a budget, recipes, a food + symptom journal, and body check-ins.</span></a>
+  <small>Everything you log is saved in this browser only. Nothing is sent anywhere. Use each app's Settings tab to export a backup.</small>
+</div>
+</body>
+</html>
